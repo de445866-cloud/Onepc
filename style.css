@@ -1,0 +1,496 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Bitter:ital,wght@0,100..900;1,100..900&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Forum&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nuosu+SIL&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Nunito Sans;
+    text-decoration: none;
+    transition: .5s all;
+}
+
+.bigcard,
+header {
+    width: 100%;
+}
+
+header {
+    height: 35px;
+    background: #050d1a;
+}
+
+nav {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.right,
+.left {
+    margin-top: 10px;
+}
+
+.qator6,
+.right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+span,
+p {
+    color: #fff;
+}
+
+.left p {
+    font-size: 15px;
+}
+
+.qator2,
+.qator3,
+.qator4,
+.qator5,
+.qator6 {
+    border-left: 1px solid #fff;
+    padding-left: 10px;
+    margin-left: 10px;
+}
+
+.qator01 {
+    margin-top: 40px;
+}
+
+.qator01 input {
+    width: 450px;
+    height: 45px;
+    background: none;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 15px;
+    color: #fff;
+    margin-left: 20px;
+}
+
+.qator01 input:focus {
+    outline: 1px solid red;
+    border: none;
+}
+
+::placeholder {
+    color: #6F7D88;
+}
+
+.section1 {
+    width: 100%;
+    height: 160px;
+    background: #000;
+    border-bottom: 1px solid #fff;
+}
+.qator02 button{
+    width: 105px;
+    height: 40px;
+    background: #ff0000;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.qator02, .noutbook, .input1, .qator02 button, .right1, .izbrannoe, .kompyuter, .sravnenie, .korzina{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+.qator02, .input1, .right1{
+    gap: 10px;
+}
+.section01 {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+.right1 span{
+    font-size: 17px;
+    margin-left: 6px;
+}
+.right span, .right1 span{
+    cursor: pointer;
+}
+
+.qator01 {
+    display: flex;
+    justify-content: space-between;
+}
+.qator02{
+    margin-top: 20px;
+}
+
+.right1 img {
+    width: 24px;
+    height: 24px;
+}
+
+/*section1 tugadi */
+.bigbox {
+    width: 100%;
+    background: #000;
+    padding: 20px;
+}
+
+.section2 {
+    width: 87%;
+    margin: auto;
+    height: 447px;
+    background-image: url("https://pc.onepc.uz/media/media/common/advertisement/bervbeve_LX9c59p.jpg");
+    background-size: 100%;
+}
+
+.section2,
+.section3,
+.section4,
+.section5,
+.section6,
+.section7,
+.section8,
+.section10,
+.section11,
+.section12 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.circle1,
+.circle2 {
+    width: 65px;
+    height: 65px;
+    background: #ff0000;
+    border-radius: 50%;
+    position: relative;
+}
+
+.circle1 i,
+.circle2 i {
+    position: absolute;
+    top: 30px;
+    left: 24px;
+}
+
+.text h1 {
+    color: #fff;
+    font-size: 30px;
+    text-decoration: underline 2px solid #ff0000;
+    text-underline-offset: 15px;
+}
+
+.text h1,
+.section3,
+.section4,
+.section5,
+.section6,
+.section7,
+.section8,
+.section10,
+.section11,
+.section12 {
+    width: 87%;
+    margin: auto;
+}
+
+/* section2 tugadi */
+.text h1 {
+    margin-top: 80px;
+}
+
+.section3,
+.section4,
+.section5,
+.section6,
+.section7,
+.section8,
+.section10,
+.section11,
+.section12 {
+    margin-top: 40px;
+}
+
+.card1,
+.card2,
+.card3,
+.card4,
+.card5 {
+    width: 250.4px;
+    height: 380px;
+    background: none;
+    border: 1px solid #212121;
+}
+
+.card1 img,
+.card2 img,
+.card3 img,
+.card4 img,
+.card5 img {
+    width: 250.4px;
+    height: 239px;
+}
+
+.section3 button,
+.section4 button,
+.section5 button,
+.section6 button,
+.section7 button,
+.section8 button,
+.section10 button,
+.section11 button,
+.section12 button {
+    width: 230px;
+    height: 39px;
+    background: #ff0000;
+    border: none;
+    font-size: 16px;
+    margin-left: 10px;
+}
+.section3 button:hover,
+.section4 button:hover,
+.section5 button:hover,
+.section6 button:hover,
+.section7 button:hover,
+.section8 button:hover,
+.section10 button:hover,
+.section11 button:hover,
+.section12 button:hover{
+    opacity: 0.7;
+    cursor: pointer;
+} 
+
+.section3 span,
+.section4 span,
+.section5 span,
+.section6 span,
+.section7 span,
+.section8 span,
+.section10 span,
+.section11 span,
+.section12 span {
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+a {
+    font-size: 16px;
+    color: #fff;
+}
+
+a,
+.section3 button,
+.section3 p,
+.section3 span,
+.chiziq,
+.section4 p,
+.section4 button,
+.section5 button,
+.section5 p,
+.section6 button,
+.section6 p,
+.section7 p,
+.section7 button,
+.section8 button,
+.section8 p,
+.section10 button,
+.section10 p,
+.section11 p,
+.section11 button,
+.section12 button,
+.section12 p {
+    margin-left: 10px;
+    margin-top: 13px;
+}
+
+.chiziq {
+    width: 230px;
+    height: 1px;
+    background: #fff;
+}
+
+.section3 p,
+.section4 p,
+.section5 p,
+.section6 p {
+    font-size: 15px;
+}
+
+/* section3, .section4,
+ .section5, .section6,
+  .section7, .section8 
+  tugadi */
+.section9, .section13{
+    width: 88%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+.section9{
+    margin-top: 100px;
+}
+
+.left1 img {
+    width: 794px;
+    height: 420px;
+}
+
+.right2 img {
+    width: 465px;
+    height: 420px;
+}
+/* section9 tugadi */
+/* section10, .section11, 
+.section12 
+tugadi */
+.chiziq1{
+    width: 87%;
+    margin: auto;
+    background: #fff;
+    height: 1px;
+    margin-top: 7px;
+}
+.section13 img{
+    width: 406px;
+    height: 210px;
+    border-radius: 6px;
+    margin-top: 50px;
+}
+.btn1{
+    width: 25px;
+    height: 8px;
+    background: #ff0000;
+    border-radius: 10px;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    justify-content: center;
+    margin-top: 40px;
+}
+.btn2, .btn3{
+width: 10px;
+height: 10px;
+background: #6F7D88;
+border-radius: 50%;
+}
+/* ----bigbox tugadi---- */
+.box{
+    width: 100%;
+    background: #191c1f;
+}
+.section14{
+    text-align: center;
+    padding-top: 60px;
+}
+.section14 h1{
+    font-size: 32px;
+    color: #fff;
+    font-weight: 700;
+}
+.section14 p{
+    width: 30%;
+    margin: auto;
+    color: hsla(0, 0%, 100%, .7);
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-top: 20px;
+}
+.inputs input{
+    width: 280px;
+    height: 45px;
+    padding: 10px;
+    font-size: 16px;
+    outline: none;
+    margin-top: 40px;
+}
+.section14 button{
+    width: 565px;
+    height: 45px;
+    background: #ff0000;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+.section14 button span{
+    margin-right: 10px;
+}
+/* section14 tugadi */
+.footer{
+width: 88%;
+margin: auto;
+display: flex;
+justify-content: space-between;
+margin-top: 50px;
+}
+.button1 img{
+    width: 30px;
+    height: 39px;
+    margin-left: 55px;
+    margin-top: 10px;
+}
+.button2 img{
+    width: 80px;
+    height: 20px;
+}
+.button3 img{
+    width: 90px;
+    height: 23px;
+}
+.button4 img{
+    width: 90px;
+    height: 35px;
+}
+.button5 img{
+    width: 80px;
+    height: 26px;
+}
+.button6 img{
+    width: 60px;
+    height: 42px;
+}
+.button1, .button2, .button3, .button4, .button5, .button6{
+    width: 150px;
+    height: 60px;
+    border-radius: 11.25px;
+    background: #212427;
+}
+.button2 img, .button3 img, .button4 img, .button5 img, .button6 img{
+    margin-left: 30px;
+    margin-top: 15px;
+}
+.buton{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10px;
+    margin-top: 15px;
+}
+.ustun3, .ustun4{
+    display: flex;
+    flex-direction: column;
+}
+.ustun4 i{
+    margin-right: 10px;
+}
+.footer p{
+    font-size: 17px;
+}
+.foter{
+    width: 60%;
+    margin: auto;
+    height: 40px;
+    display: flex;
+}
+
+
+
